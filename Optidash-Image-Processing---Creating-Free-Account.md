@@ -31,7 +31,7 @@ _In order to try the functionalities of the Optidash Image Processing API for fr
  
 ## Reference
 ### Setting up your account
-_To set up details of your account and learn more about other available options, use the menu on the left side of the screen: 
+To set up details of your account and learn more about other available options, use the menu on the left side of the screen:
 
 
 
