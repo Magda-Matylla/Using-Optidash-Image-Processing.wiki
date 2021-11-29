@@ -21,7 +21,7 @@ _In order to try the functionalities of the Optidash Image Processing API for fr
 - Make sure your password is at least 6 characters long.
 - Provide a valid email address.
 
-4. Click the blue "Create Account" button at the bottom of the screen:
+4. Click "Create Account" button at the bottom of the screen:
 
 
 5. Clicking "Create Account" button generates an automatic email asking you to confirm your email. Check your mailbox (including your spam  folder) and confirm the email:
