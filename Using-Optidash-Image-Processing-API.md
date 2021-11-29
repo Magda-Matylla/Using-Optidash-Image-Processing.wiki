@@ -8,17 +8,30 @@ _You can try all Optidash API functionalities for free by creating a free accoun
 ### Prerequisites
 _In order to try the functionalities of the Optidash Image Processing API for free, visit: [Optidash Image Processing Platform](https://optidash.ai/). The link will direct you to the following homepage:_
 
-
+![Optidash Homepage](https://github.com/Magda-Matylla/Using-Optidash-Image-Processing/issues/1#issue-1066556503)
 
 ### Steps
-_In this section provide the steps that the users need to follow to achieve the needed result. Make sure you focus on the exact steps that the user needs to perform._
-### Result
-_In this section provide information on the expected result, once the user performs the steps of the task._
-### Example
-_In this section example on performing the steps to achieve the expected result._
 
+1. In the top right corner of the main bar click "Try it Free" button:
+
+2. You will be directed to the following form:
+
+3. Fill in all the required information. 
+
+- Make sure your password is at least 6 characters long.
+- Provide a valid email address.
+
+4. Click the blue "Create Account" button at the bottom of the screen:
+
+
+5. Clicking "Create Account" button generates an automatic email asking you to confirm your email. Check your mailbox (including your spam  folder) and confirm the email:
+
+6. You have successfully created your Free Account: 
+
+ 
 ## Reference
-### Summary
-_In this section provide a brief summary of the reference information plan to provide. This should allow the users to understand what they will find on this page._
-### <Freestyle Heading>
-_Choose an appropriate heading for your reference information, then list it. Often the table format fits nice for reference information._
+### Setting up your account
+_To set up details of your account and learn more about other available options, use the menu on the left side of the screen: 
+
+
+
