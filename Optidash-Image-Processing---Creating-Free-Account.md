@@ -20,7 +20,7 @@ _In order to try the functionalities of the Optidash Image Processing API for fr
 
 3. You will be directed to the following form:
 
-
+![Optidash Homepage](https://user-images.githubusercontent.com/56171565/143955371-e25faca4-b9a0-4099-9238-6d2bc531b2f0.png)
 
 4. Fill in the required information. 
 
