@@ -43,5 +43,5 @@ _In order to try the functionalities of the Optidash Image Processing API for fr
 ### Setting up your account
 To set up details of your account and learn more about other available options, use the menu on the left side of the screen:
 
-
+![Optidash Homepage](https://user-images.githubusercontent.com/56171565/143955543-756e8ef7-fb17-43d6-ac12-74d5b07bf9de.png)
 
