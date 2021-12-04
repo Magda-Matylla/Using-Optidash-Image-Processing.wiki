@@ -1,44 +1,15 @@
-# Overview
-Here you can find a set of example pages. You can use them as guidance on how to organize your own pages on GitHub.
-# Instructions
-1. Choose the project to document.
-2. Define your target audience.
-3. Define the deliverable you will create for your target audience.
-4. Develop the UA asset.
-5. Publish the UA asset.
-# Templates
-To make your work easier, there are several templates that represent the different information types you can use to write your software documentation.
-When writing your pages, make sure you keep the different types of information clearly separated. This means that you use:
 
-| Information type | Description |
- --- | ---
-| Concept | Use it to provide conceptual information, answering the question "What is this?" |
-| Task | Use it to provide instructional information, answering the question "How to do this?" |
-| Reference | Use it to provide additional information, such as a table with reference values, or additional information |
+## Task Description
 
-## Concept
-### Summary
-_In this section provide a brief summary of the conceptual information you plan to provide. This should allow the users to understand what they will find on this page._
-### Detailed Overview
-_In this section provide the details related to your conceptual information. This should allow the users to deep dive into understanding the concept. Use appropriate graphic or video files to explain the details._
+_In this section you will find a link to the API Documentation exercise in Swagger.
+Please note, that the documentation does not reflect the real Optidash API documentation and is a mere copy-repeat process based on the JPDocu lecture. The idea was to understand the concept and process of API documentation._
+### Optidash API Overview
+_All requests to the API must be authenticated with your unique API Key using either HTTP Basic Auth or Bearer Auth. When using HTTP Basic Auth you must provide your API Key as the username value. You do not need to provide a password. If you need to authenticate via Bearer Auth using the Authorization header, you must set your API Key as credentials._
 ### Example
-_In this section provide an example of the conceptual information you plan to provide. A specific example often helps your users better understand a concept._
+_You may use the Account Endpoint https://api.optidash.ai/1.0/account to test your credentials for validity._
+
+### Swagger Exercise
+_Link to the API Documentation exercise in Swagger:_
+[Optidash API Documentation Test in Swagger](https://app.swaggerhub.com/apis/MaFrMat/Optidash_2.0/1.0.0)
 
 
-## Task
-### Summary
-_In this section provide a brief summary of the task or procedure information you plan to provide. This should allow the users to understand what they will achieve when following the steps described on this page._
-### Prerequisites
-_In this section provide information on the steps, knowledge, or artifacts that the users need to have before trying to follow the steps of your task. This should ensure that the users are properly prepared to perform the steps described on this page._
-### Steps
-_In this section provide the steps that the users need to follow to achieve the needed result. Make sure you focus on the exact steps that the user needs to perform._
-### Result
-_In this section provide information on the expected result, once the user performs the steps of the task._
-### Example
-_In this section example on performing the steps to achieve the expected result._
-
-## Reference
-### Summary
-_In this section provide a brief summary of the reference information plan to provide. This should allow the users to understand what they will find on this page._
-### <Freestyle Heading>
-_Choose an appropriate heading for your reference information, then list it. Often the table format fits nice for reference information._
