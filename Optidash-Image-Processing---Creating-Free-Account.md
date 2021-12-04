@@ -16,7 +16,7 @@ _In order to try the functionalities of the Optidash Image Processing API for fr
 
 2. Click "Try it Free" button in the top right corner:
 
-
+![Optidash Homepage](https://user-images.githubusercontent.com/56171565/143955303-4a63f15f-9895-4a9a-b0cf-b3cfc1aa80ed.png)
 
 3. You will be directed to the following form:
 
