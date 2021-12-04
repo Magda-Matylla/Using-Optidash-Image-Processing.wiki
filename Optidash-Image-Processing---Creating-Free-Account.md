@@ -20,6 +20,8 @@ _In order to try the functionalities of the Optidash Image Processing API for fr
 
 3. You will be directed to the following form:
 
+
+
 4. Fill in the required information. 
 
 - Make sure your password is at least 6 characters long.
