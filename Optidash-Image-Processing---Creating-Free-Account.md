@@ -29,6 +29,7 @@ _In order to try the functionalities of the Optidash Image Processing API for fr
 
 4. Click "Create Account" button at the bottom of the screen:
 
+![Optidash Homepage](https://user-images.githubusercontent.com/56171565/143955406-a5d00752-843b-41e7-ad1d-8ecdb19a9f6d.png)
 
 5. Clicking "Create Account" button generates an automatic email asking you to confirm your email. Check your mailbox (including your spam  folder) and confirm the email:
 
