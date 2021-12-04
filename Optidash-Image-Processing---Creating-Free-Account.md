@@ -37,6 +37,7 @@ _In order to try the functionalities of the Optidash Image Processing API for fr
 
 6. You have successfully created your Free Account: 
 
+![Optidash Homepage](https://user-images.githubusercontent.com/56171565/143955497-3a957172-f353-4d3c-b186-9ba7c8a3c334.png)
  
 ## Reference
 ### Setting up your account
