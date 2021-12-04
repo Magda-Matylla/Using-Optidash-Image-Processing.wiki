@@ -8,15 +8,19 @@ _You can try all Optidash API functionalities for free by creating a free accoun
 ### Prerequisites
 _In order to try the functionalities of the Optidash Image Processing API for free, visit: [Optidash Image Processing Platform](https://optidash.ai/). The link will direct you to the following homepage:_
 
-![Optidash Homepage](https://github.com/Magda-Matylla/Using-Optidash-Image-Processing/issues/1#issue-1066556503)
+![Optidash Homepage](https://user-images.githubusercontent.com/56171565/143950871-161aabc4-46e7-43ef-a11a-0590cbd17426.png)
 
 ### Steps
 
-1. In the top right corner of the main bar click "Try it Free" button:
+1. Go to the main navigation bar at the top of the page. 
 
-2. You will be directed to the following form:
+2. Click "Try it Free" button in the top right corner:
 
-3. Fill in all the required information. 
+
+
+3. You will be directed to the following form:
+
+4. Fill in the required information. 
 
 - Make sure your password is at least 6 characters long.
 - Provide a valid email address.
